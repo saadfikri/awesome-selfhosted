@@ -2085,6 +2085,7 @@ _Related: [Ticketing](#ticketing), [Task Management & To-do Lists](#task-managem
 
 Tools and software for [software testing](https://en.wikipedia.org/wiki/Software_testing).
 
+- [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Quality engineering and test management platform with multi-framework test import (JUnit, Playwright, Cypress, TestNG, Maestro), flaky test detection, AI-powered failure analysis, release quality gates, and Slack/Teams notifications. ([Source Code](https://github.com/saadfikri/OpenQualityHub)) `AGPL-3.0` `Java/Docker`
 - [Bencher](https://bencher.dev/) - Suite of continuous benchmarking tools designed to catch performance regressions in CI. ([Source Code](https://github.com/bencherdev/bencher)) `MIT/Apache-2.0` `Rust`
 - [Request Inbox](https://request-inbox.com/) - Collect and inspect HTTP requests for testing and debugging. Create and manage inboxes, capture detailed request data, configure custom responses. ([Demo](https://request-inbox.com/), [Source Code](https://github.com/jesusnoseq/request-inbox)) `Apache-2.0` `Docker`
 - [WebHook Tester](https://github.com/tarampampam/webhook-tester) - Powerful tool for testing WebHooks and more. `MIT` `Docker/Go/deb/K8S`
